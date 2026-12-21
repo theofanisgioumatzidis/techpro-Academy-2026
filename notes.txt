@@ -1,0 +1,84 @@
+διακιόματα σε αρχεία
+owner, user, guest
+
+
+absolut path: C:/sjfnr/vwrvwr/rvbwrv/pictures/logo.jpg
+relative path: ../pictures/logo.jpg
+
+
+debugging in vs code
+
+
+skills sto claude
+
+fast-forward merge
+
+git rebase -i HEAD~2
+
+
+GitHub -> public Private
+
+
+Connect github in git in wsl
+
+types of dbs
+
+
+/mnt/c/
+
+
+git log --online --all --graph
+
+
+
+τι γίνεται όταν έχω κάνει αλλαγες και αλλάζω branch
+
+
+vi test.java && javac test.java && java test
+
+
+συντομέυσεις
+
+
+
+git diff
+
+git difftool
+
+git restore <file>
+
+.gitignore
+
+
+linked list
+
+checkout vs switch
+
+
+git push --set-upstream
+
+
+clone kantasis
+
+
+
+fork vs clone
+
+jvm
+
+
+xor in java
+
+
+αρνητικά εμου: refocus, content switching
+
+
+agent.md
+
+mvn clean compile exec:java
+
+Access Modifier
+
+new initiating
+
+new γιατι υπάρτχει
